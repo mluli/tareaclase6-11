@@ -1,0 +1,28 @@
+{
+  "usuario": {
+    "nombres": "Juan",
+    "apellido": "Pérez",
+    "telefono": "3511234567",
+    "dni": "20268800",
+    "provincia": "Córdoba",
+    "localidad": "Córdoba",
+    "dia": "15",
+    "mes": "08",
+    "anio": "1995",
+    "email": "juan.perez90@example.com",
+    "password": "P@ssw0rd123"
+  },
+  "usuarioExistente": {
+    "nombres": "María",
+    "apellido": "González",
+    "telefono": "3512345678",
+    "dni": "30456789",
+    "provincia": "Córdoba",
+    "localidad": "Córdoba",
+    "dia": "20",
+    "mes": "05",
+    "anio": "1990",
+    "email": "usuario.existente@ticketazo.com.ar",
+    "password": "P@ssw0rd456"
+  }
+}
