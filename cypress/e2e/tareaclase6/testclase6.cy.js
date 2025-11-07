@@ -7,7 +7,7 @@ describe('Formulario de Registro', () => {
     const usuario = {
       nombres: 'Juan',
       apellido: 'Pérez',
-      telefono: '3511234567',
+      telefono: '351123567',
       dni: '20268800',
       provincia: 'Córdoba',
       localidad: 'Córdoba',
